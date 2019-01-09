@@ -38,7 +38,7 @@ _DeS_ - The Poetical Works of William Wordsworth, E. De Selincourt, ed., 1944.
 #10. **accoutrements!**] accoutrement! _LB2, LB3_ | accoutrement^ _1815, 1820, 1824_ | accoutrement, _1827, 1828, 1832, DeS_  
 #11. **brambles,**] ~,— _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
 #12. **was.**] ~! _1827, 1828, 1832, DeS_ | **Among the woods,**] O'er path-less rocks, _DeS_  
-#13. **And o'er the pathless rocks, I forc'd my way**] Through beds of matted fern, and tangled thickets, add. _DeS_ | forced _LB3, 1815, 1820, 1824, 1827, 1832_  
+#13. **And o'er the pathless rocks, I forc'd my way**] Through beds of matted fern, and tangled thickets, add. _DeS_ | **forced** _LB3, 1815, 1820, 1824, 1827, 1832_  
 #14. **Until, at length,**] Forcing my way, _DeS_  
 #16. **Droop'd**] Drooped _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | **wither'd**] withered _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
 #17, **devastation,**] ~; _DeS_  

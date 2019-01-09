@@ -1,7 +1,7 @@
 # NUTTING 
 
 
-——————————————It seems a day
+————————————It seems a day
 
 (I speak of one from many singled out)
 

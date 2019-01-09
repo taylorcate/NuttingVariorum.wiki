@@ -68,3 +68,5 @@ _DeS_ - The Poetical Works of William Wordsworth, E. De Selincourt, ed., 1944.
 #52. **Maiden!**] ~, _DeS_  
 #53. **heart**] ~; _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
 #54. **Touch,——**] ~^—— _1820, 1824, 1827, 1828, 1832, DeS_ | **Spirit**] spirit _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+
+_*Because this apparatus only includes editions published up to 1832, there are gaps in the transmission record of the variants. For example, there are instances where the De Selincourt edition is the only text which records a specific variant (see line 17 or 33) . As I've stated before, this edition is meant to evolve with the evidence it attaches itself to, and as the later editions collected during the poet's life become publicly available I will reenter the text until I can accurately say I've tracked all of the variants. Check back often for updates!_

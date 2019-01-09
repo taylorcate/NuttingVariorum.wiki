@@ -24,47 +24,47 @@ _DeS_ - The Poetical Works of William Wordsworth, E. De Selincourt, ed., 1944.
 
 ***
  
-#1. day,] ~^ 1832, DeS  
-#2. One of those heavenly...] (I speak of one from many singled out) add. LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#2. die,] ~; 1820, 1824, 1827, 1828, 1832, DeS  
-#3. When forth I sallied from our cottage-door,*] When, in eagerness of boyish hope, | I left our cottage-threshold, sallying forth 1827, 1828, 1832, DeS  
-#3. cottage-door,*] Cottage-door,* LB2 | Cottage-door*, LB3, 1815 | Cottage-door,^ 1820, 1824  
-#4. And with a wallet...] With a huge wallet... 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#5. nutting crook] nutting-crook 1815, 1820, 1824, 1827, 1828, 1832, DeS | hand,] ~; DeS | turn'd] turned LB3, 1827, 1828, DeS  
-#6. Towards the distant woods,] Tow'rd some far-distant wood, DeS  
-#7. Trick'd] Tricked LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS | Beggar's weeds] cast-off weeds 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#8. Put on for the occasion, by advice] Which for that service has been husbanded, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#9. And exhortation of my frugal Dame.] By exhortation of my frugal Dame. 1815, 1820, 1824, 1827, 1828 | ...Dame— DeS  
-#10. accoutrements!] accoutrement! LB2, LB3 | accoutrement^ 1815, 1820, 1824 | accoutrement, 1827, 1828, 1832, DeS  
-#11. brambles,] ~,— 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#12. was.] ~! 1827, 1828, 1832, DeS | Among the woods,] O'er path-less rocks, DeS  
-#13. And o'er the pathless rocks, I forc'd my way] Through beds of matted fern, and tangled thickets, add. DeS | forced LB3, 1815, 1820, 1824, 1827, 1832  
-#14. Until, at length,] Forcing my way, DeS  
-#16. Droop'd] Drooped LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS | wither'd] withered LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#17, devastation,] ~; DeS  
-#18. milk-white] tempting DeS  
-#21. and] ~, 1820, 1824, 1827, 1828, 1832, DeS  
-#23. banquet,] ~,— 1815, 1820, 1824, 1827, 1828, 1832 | ~;— DeS  
-#24. play'd] played LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#25. those,] ~^ DeS  
-#26. bless'd] blessed LB3, 1815, 1820, 1824 | blest 1827, 1828, 1832, DeS  
-#27. hope.—] ~.^ DeS  
-#28. —Perhaps] ^Perhaps 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#30. eye,] ~; LB2, LB3, 1815, 1820, 1827, 1828, 1832, DeS  
-#32. For ever] Forever 1824  | ever,] ~,— 1815, 1820, 1824, 1827, 1828, 1832  | ~; DeS  
-#33. And] ~— DeS  
-#34. fleec'd] fleeced LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS | beneath] under DeS  
-#35. me] ~, 1815, 1820, 1824, 1827, 1828, 1832, DeS | scatter'd] scattered LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS | sheep,] ~— DeS  
-#38. ease,] ~; LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS | secure] ~, LB3, 1815, 1820, 1824, 1827, 1832, DeS  
-#42. dragg'd] dragged LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#43. ravage; ] ~: DeS  
-#44. bower] ~, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#45. Deform'd] Deformed LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#46. and] ~, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#48. Even then, when from the bower I turn'd away] Ere from the mutilated bower I turned DeS  
-#48. turn'd] turned 1815, 1820, 1824, 1827, 1828, 1832  | away,] ~^ LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832  
-#49. kings] ~, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#51. trees] ~, DeS  
-#52. Maiden!] ~, DeS  
-#53. heart] ~; LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS  
-#54. Touch,——] ~^—— 1820, 1824, 1827, 1828, 1832, DeS | Spirit] spirit 1815, 1820, 1824, 1827, 1828, 1832, DeS  
+#1. day,] ~^ _1832, DeS_  
+#2. One of those heavenly...] (I speak of one from many singled out) add. _LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#2. die,] ~; _1820, 1824, 1827, 1828, 1832, DeS_  
+#3. When forth I sallied from our cottage-door,*] When, in eagerness of boyish hope, | I left our cottage-threshold, sallying forth _1827, 1828, 1832, DeS_  
+#3. cottage-door,*] Cottage-door,* _LB2_ | Cottage-door*, _LB3, 1815_ | Cottage-door,^ _1820, 1824_  
+#4. And with a wallet...] With a huge wallet... _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#5. nutting crook] nutting-crook _1815, 1820, 1824, 1827, 1828, 1832, DeS_ | hand,] ~; _DeS_ | turn'd] turned _LB3, 1827, 1828, DeS_  
+#6. Towards the distant woods,] Tow'rd some far-distant wood, _DeS_  
+#7. Trick'd] Tricked _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | Beggar's weeds] cast-off weeds _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#8. Put on for the occasion, by advice] Which for that service has been husbanded, _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#9. And exhortation of my frugal Dame.] By exhortation of my frugal Dame. _1815, 1820, 1824, 1827, 1828_ | ...Dame— _DeS_  
+#10. accoutrements!] accoutrement! _LB2, LB3_ | accoutrement^ _1815, 1820, 1824_ | accoutrement, _1827, 1828, 1832, DeS_  
+#11. brambles,] ~,— _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#12. was.] ~! _1827, 1828, 1832, DeS_ | Among the woods,] O'er path-less rocks, _DeS_  
+#13. And o'er the pathless rocks, I forc'd my way] Through beds of matted fern, and tangled thickets, add. _DeS_ | forced _LB3, 1815, 1820, 1824, 1827, 1832_  
+#14. Until, at length,] Forcing my way, _DeS_  
+#16. Droop'd] Drooped _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | wither'd] withered _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#17, devastation,] ~; _DeS_  
+#18. milk-white] tempting _DeS_  
+#21. and] ~, _1820, 1824, 1827, 1828, 1832, DeS_  
+#23. banquet,] ~,— _1815, 1820, 1824, 1827, 1828, 1832_ | ~;— _DeS_  
+#24. play'd] played _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#25. those,] ~^ _DeS_  
+#26. bless'd] blessed _LB3, 1815, 1820, 1824_ | blest _1827, 1828, 1832, DeS_  
+#27. hope.—] ~.^ _DeS_  
+#28. —Perhaps] ^Perhaps _1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#30. eye,] ~; _LB2, LB3, 1815, 1820, 1827, 1828, 1832, DeS_  
+#32. For ever] Forever _1824_  | ever,] ~,— _1815, 1820, 1824, 1827, 1828, 1832_  | ~; _DeS_  
+#33. And] ~— _DeS_  
+#34. fleec'd] fleeced _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | beneath] under _DeS_  
+#35. me] ~, _1815, 1820, 1824, 1827, 1828, 1832, DeS_ | scatter'd] scattered _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | sheep,] ~— _DeS_  
+#38. ease,] ~; _LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_ | secure] ~, _LB3, 1815, 1820, 1824, 1827, 1832, DeS_  
+#42. dragg'd] dragged _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#43. ravage; ] ~: _DeS_  
+#44. bower] ~, _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#45. Deform'd] Deformed _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#46. and] ~, _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#48. Even then, when from the bower I turn'd away] Ere from the mutilated bower I turned _DeS_  
+#48. turn'd] turned _1815, 1820, 1824, 1827, 1828, 1832_  | away,] ~^ _LB2, LB3, 1815, 1820, 1824, 1827, 1828, 1832_  
+#49. kings] ~, _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#51. trees] ~, _DeS_  
+#52. Maiden!] ~, _DeS_  
+#53. heart] ~; _LB3, 1815, 1820, 1824, 1827, 1828, 1832, DeS_  
+#54. Touch,——] ~^—— _1820, 1824, 1827, 1828, 1832, DeS_ | Spirit] spirit _1815, 1820, 1824, 1827, 1828, 1832, DeS_  

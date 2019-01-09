@@ -11,7 +11,7 @@ I knew from the start of this project that this edition would live online. A gre
 
 There are some key differences between print and digital editions that must be considered before an editor embarks on their editing adventure. The digital edition, uniquely, is uninhibited by space restrictions caused by budget or printing and binding abilities, whereas digital transcriptions and digitized images only occupy as much space as is necessary to store them in the cloud. This blows the door to creative representation wide open, allowing the editor to fully conceptualize each bit of evidence they’ll bring forward to make their case and how they can place it on the page. In developing a website to house my witnesses, I was able to explore many methods of representation and collation that simply would not have been possible were print space an issue. Also, information and interconnected threads can be as easily hidden in an online edition as shown, meaning the editor can take a step back and allow the reader or user to interact with as many elements of the rationale as they feel compelled to discover. I wanted to create an appealing, relaxed, edition that gently leads the user down the path Wordsworth laid for us. While I do not feel as though I've achieved this in the first iteration, I feel confident that the second release of the edition—completed in time to be presented to the [Wordsworth Trust](https://wordsworth.org.uk/) in early March—will give me the opportunity to bring the edition one step closer to this winding road of possibility.  
 
-### Best, Taylor Brown
+**Best, Taylor Brown**
 
 
 

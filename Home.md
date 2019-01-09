@@ -1,7 +1,7 @@
 # Letter From the Editor  
 ## Dear Readers,  
 
-Thank you stopping by! I'm so glad you took the time to check out my edition. Throughout this Wiki you will find nuggets of my editing rationale and, throughout this code, the many witnesses and components of a complex, edited text. As a major proponent of Open Access/Open Source research, I hope any visitors would consider this public repo as a safe environment that facilitates meaningful interactions. Please feel free to contact me at the address below with any questions or comments. Happy Reading!
+Thank you for stopping by! I'm so glad you took the time to check out my edition. Throughout this Wiki, you will find nuggets of my editing rationale and, throughout this code, the many witnesses and components of a complex, edited text. As a major proponent of Open Access/Open Source research, I hope any visitors would consider this public repo as a safe environment that facilitates meaningful interactions. Please feel free to contact me at the address below with any questions or comments. Happy Reading!
 
 ***
 

@@ -118,7 +118,7 @@ _*Reading-Text taken from the E. De Selincourt Poetical Works of William Wordswo
 ## Annotations:  
 _*Notes were informed by Daniel Robinson's annotations to the poem prepared for his edition of Lyrical Ballads: forthcoming in 2019 from Bloomsbury Press._  
  
-**Nutting.** By WW, written winter 1798-99, while WW and Dorothy were in Goslar, Germany. This poem was among the fragments and passages WW wrote as he began to compose his master-work and biographical epic, _The Prelude._   
+**Nutting.** By WW, written winter 1798-99, while WW and Dorothy were in Goslar, Germany. This poem was among the fragments and passages WW wrote as he began to compose his master-work and autobiographical epic, _The Prelude._   
 
 **#3. our cottage-threshold:** "The house at which I was boarded during the time I was at School." [WW's Note] The house is Hugh and Ann Tyson's cottage at Colthouse, near Hawkshead where WW attended grammar school before attending Cambridge.  
 
